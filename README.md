@@ -78,5 +78,6 @@ src/
 2. Inicie o projeto pela classe principal
 3. A UI irá abrir mostrando a tabela de contatos
 ---
-## ■■■ Autor
-Lucas Campos Ferreira ■
+## 👨‍💻 Autor
+
+Lucas Campos – Desenvolvedor & Estruturação do projeto
